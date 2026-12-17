@@ -151,10 +151,10 @@ footer{text-align:center;color:var(--muted);font-size:.88rem;padding:34px 0 50px
 <section id="about"><div class="wrap about">
   <div>
     <h2>Building AI that finds the right answer</h2>
-    <p>I’m a pre-final year B.Tech student in Computer Science (AI &amp; Machine Learning) at VIT Bhopal. I like problems where the model is only one part: the data has to be cleaned, searched, cited and served fast.</p>
+    <p>I’m a final year B.Tech student in Computer Science (AI &amp; Machine Learning) at VIT Bhopal. I like problems where the model is only one part: the data has to be cleaned, searched, cited and served fast.</p>
     <p>My projects cover hybrid retrieval, OCR for scanned Hindi documents, semantic caching and Chrome extensions backed by LLMs. I’m looking for an AI/ML Engineer or AI Engineer internship where I can ship production-grade systems.</p>
     <div class="facts">
-      <div class="fact"><strong>8.32</strong><span>CGPA, VIT Bhopal (2027)</span></div>
+      <div class="fact"><strong>8.40</strong><span>CGPA, VIT Bhopal (2027)</span></div>
       <div class="fact"><strong>2,000+</strong><span>documents in my semantic search engine</span></div>
       <div class="fact"><strong>13</strong><span>Indian languages in SummarAIze</span></div>
     </div>
@@ -184,14 +184,15 @@ footer{text-align:center;color:var(--muted);font-size:.88rem;padding:34px 0 50px
 
     <article class="card has-media" style="--i:1">
       <h3>SummarAIze: AI Webpage Summarizer</h3>
-      <div class="when">May 2026 – Jun 2026 · Chrome extension</div>
+      <div class="when">May 2026 – Jun 2026 · Chrome extension · Updated Dec 2026</div>
       <p class="why">Long articles waste time. I wanted a summary in my own language, one click away.</p>
       <ul>
-        <li>Engineered a Chrome extension that summarizes webpages in real time using Llama 3.3-70B via the Groq API with streaming SSE responses, supporting 5 summary modes (Quick, Detailed, Bullets, ELI5, Q&amp;A) across 13 Indian languages.</li>
-        <li>Deployed a Cloudflare Worker proxy to keep API keys fully server-side and integrated Mozilla Readability with custom DOM extraction for high-quality content ingestion.</li>
-        <li>Shipped summary history, one-click export and right-click summarization.</li>
+        <li>Engineered a Manifest V3 Chrome extension that streams webpage summaries in real time from GPT-OSS 120B (Groq) over SSE, with 5 modes (Quick, Detailed, Bullets, ELI5, Q&amp;A) and output in 13 Indian languages.</li>
+        <li>Secured the API key behind a Cloudflare Worker proxy that fixes the model, token limit and input size server-side and passes upstream error codes through; extracted clean article text using Mozilla Readability with a custom DOM fallback.</li>
+        <li>Diagnosed a production outage after Groq retired the original Llama 3.3-70B model, migrated to GPT-OSS 120B, and fixed a streaming parser bug that dropped tokens when SSE chunks split mid-line, by buffering partial lines.</li>
+        <li>Redesigned the popup UI and added summary history, one-click export and right-click selection summarization.</li>
       </ul>
-      <div class="chips"><span>JavaScript</span><span>Groq API</span><span>Llama 3.3-70B</span><span>Cloudflare Workers</span><span>Mozilla Readability</span><span>Chrome MV3</span></div>
+      <div class="chips"><span>JavaScript</span><span>Groq API</span><span>GPT-OSS 120B</span><span>Cloudflare Workers</span><span>Mozilla Readability</span><span>Chrome MV3</span></div>
       <div class="links"><a href="https://github.com/LavishDixit/summarAIze-Extension" target="_blank" rel="noopener">View code on GitHub</a></div>
       <figure class="media">
         <div class="screen">
@@ -243,7 +244,7 @@ footer{text-align:center;color:var(--muted);font-size:.88rem;padding:34px 0 50px
   <h2>Education and certifications</h2>
   <p class="sub">Where I study and what I have completed on the side.</p>
   <div class="rows">
-    <div class="row"><div><b>B.Tech CSE (AI &amp; ML)</b><br><span>Vellore Institute of Technology, Bhopal</span></div><span>2023 – 2027 · 8.32 CGPA</span></div>
+    <div class="row"><div><b>B.Tech CSE (AI &amp; ML)</b><br><span>Vellore Institute of Technology, Bhopal</span></div><span>2023 – 2027 · 8.40 CGPA</span></div>
     <div class="row"><div><b>12th (PCM)</b><br><span>St. Matthews Mission School, Udaipur</span></div><span>2023 · 69.2%</span></div>
     <div class="row"><div><b>10th</b><br><span>Maharana Mewar Public School, Udaipur</span></div><span>2021 · 94.6%</span></div>
     <div class="row"><div><b>Google IT Support Certificate</b><br><span>Google Career Certificates (Coursera)</span></div><span>Mar 2026</span></div>
